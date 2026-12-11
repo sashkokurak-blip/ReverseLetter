@@ -3,6 +3,10 @@
 public class Main {
     public static void main(String[] args) {
         String checks = "J@va the be$t!123";
+        reverseLetter(checks);
+    }
+
+    public static void reverseLetter(String checks) {
         char[] chars = checks.toCharArray();
         int left = 0;
         int right = chars.length - 1;
