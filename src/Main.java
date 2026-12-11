@@ -28,10 +28,10 @@ public class Main {
                 }
                 System.out.println(new String(chars));
             } else {
-                System.out.println("ОШИБКА! Строка не может состоять из одного символа!");
+                System.out.println(checks);
             }
         } else {
-            System.out.println("ОШИБКА! Строка пустая!");
+            System.out.println("");
         }
     }
 }
